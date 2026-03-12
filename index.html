@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Elena Voss — International Fashion Model. London & New York. Editorial, Runway, Commercial.">
+  <title>Elena Voss — Model</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Preconnect fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body data-page="home">
+
+  <!-- ══════════════════════════════════════════════════════════════
+       CUSTOM CURSOR
+  ══════════════════════════════════════════════════════════════ -->
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- ══════════════════════════════════════════════════════════════
+       PAGE LOADER
+  ══════════════════════════════════════════════════════════════ -->
+  <div id="page-loader" aria-hidden="true">
+    <div class="loader__name"><span>ELENA VOSS</span></div>
+    <div class="loader__bar-wrap">
+      <div class="loader__bar"></div>
+    </div>
+    <div class="loader__pct" style="font-size:.65rem;letter-spacing:.3em;color:rgba(249,246,241,.35);font-family:var(--sans);font-weight:300;margin-top:.2rem;">Loading</div>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════════════════
+       BARBA CURTAIN - Page transition overlay
+  ══════════════════════════════════════════════════════════════ -->
+  <div id="barba-curtain" class="barba-curtain" aria-hidden="true"></div>
+
+  <!-- ══════════════════════════════════════════════════════════════
+       MENU OVERLAY - Mobile navigation
+  ══════════════════════════════════════════════════════════════ -->
+  <div id="menu-overlay" class="menu-overlay" role="dialog" aria-modal="true" aria-label="Navigation menu">
+    <a href="#hero"      class="menu-overlay__item"><span>Home</span></a>
+    <a href="#about"     class="menu-overlay__item"><span>About</span></a>
+    <a href="#portfolio" class="menu-overlay__item"><span>Portfolio</span></a>
+    <a href="#contact"   class="menu-overlay__item"><span>Contact</span></a>
+    <a href="story.html" class="menu-overlay__item"><span>The Story</span></a>
+    <div class="menu-overlay__socials">
+      <span>Instagram</span>
+      <span>Pinterest</span>
+      <span>Booking</span>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════════════════
+       BARBA WRAPPER - Required for page transitions
+  ══════════════════════════════════════════════════════════════ -->
+  <div data-barba="wrapper">
+    <!-- ══════════════════════════════════════════════════════════════
+         MAIN CONTAINER - Barba will replace this element during transitions
+    ══════════════════════════════════════════════════════════════ -->
+    <main data-barba="container" data-barba-namespace="home">
+
+      <!-- ═══════════════════════════════════════════════════════════════
+           NAVIGATION BAR
+      ═══════════════════════════════════════════════════════════════ -->
+      <nav id="main-nav" class="nav dark-nav" aria-label="Main navigation">
+        <div class="nav__left">
+          <a href="#about"     class="nav__link">About</a>
+          <a href="#portfolio" class="nav__link">Portfolio</a>
+          <a href="story.html" class="nav__link">Story</a>
+          <a href="#contact"   class="nav__link">Contact</a>
+        </div>
+
+        <a href="index.html" class="nav__brand">Elena Voss<sup>®</sup></a>
+
+        <div class="nav__right">
+          <a href="#contact" class="nav__cta cursor-target">Book Now</a>
+          <button class="nav__ham" id="ham-btn" aria-label="Toggle menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </nav>
+
+      <!-- ═══════════════════════════════════════════════════════════════
+           SECTION 1: HERO
+      ═══════════════════════════════════════════════════════════════ -->
+      <section id="hero" class="hero" aria-label="Hero section">
+
+        <!-- Full-screen portrait background -->
+        <div class="hero__portrait" role="img" aria-label="Elena Voss portrait">
+          <img
+            src="assets/cover.png"
+            alt="Elena Voss — fashion portrait"
+            loading="eager"
+          >
+        </div>
+
+        <!-- Left and right side captions -->
+        <div class="hero__body">
+          <div class="hero__side hero__side--left">
+            <p class="hero__caption">
+              <strong>International</strong>
+              <strong>Model</strong>
+            </p>
+          </div>
+
+          <div class="hero__side hero__side--right">
+            <p class="hero__caption" style="text-align:right">
+              <strong>Based in</strong>
+              <strong>London &amp; NYC</strong>
+            </p>
+          </div>
+        </div>
+
+        <!-- Scroll indicator -->
+        <div class="hero__scroll" aria-hidden="true">
+          <div class="hero__scroll-line"></div>
+          <span>Scroll</span>
+        </div>
+
+      </section>
+
+      <!-- ═══════════════════════════════════════════════════════════════
+           TICKER - Scrolling text banner
+      ═══════════════════════════════════════════════════════════════ -->
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker__track">
+          <span class="ticker__item">Editorial<span class="ticker__dot"></span></span>
+          <span class="ticker__item">Runway<span class="ticker__dot"></span></span>
+          <span class="ticker__item">Commercial<span class="ticker__dot"></span></span>
+          <span class="ticker__item">Haute Couture<span class="ticker__dot"></span></span>
+          <span class="ticker__item">Lookbook<span class="ticker__dot"></span></span>
+          <span class="ticker__item">Magazine Cover<span class="ticker__dot"></span></span>
+          <span class="ticker__item">Campaigns<span class="ticker__dot"></span></span>
+          <span class="ticker__item">Editorial<span class="ticker__dot"></span></span>
+          <span class="ticker__item">Runway<span class="ticker__dot"></span></span>
+          <span class="ticker__item">Commercial<span class="ticker__dot"></span></span>
+          <span class="ticker__item">Haute Couture<span class="ticker__dot"></span></span>
+          <span class="ticker__item">Lookbook<span class="ticker__dot"></span></span>
+          <span class="ticker__item">Magazine Cover<span class="ticker__dot"></span></span>
+          <span class="ticker__item">Campaigns<span class="ticker__dot"></span></span>
+        </div>
+      </div>
+
+      <!-- ═══════════════════════════════════════════════════════════════
+           SECTION 2: ABOUT
+      ═══════════════════════════════════════════════════════════════ -->
+      <section id="about" class="section" aria-labelledby="about-heading">
+        <div class="about__grid">
+
+          <!-- Left side: Images -->
+          <div class="about__visual js-reveal-left">
+            <div class="about__img-main cursor-target">
+              <img
+                src="assets/img-street.jpg"
+                alt="Elena Voss — black and white portrait"
+                loading="lazy" width="600" height="800"
+                style="object-position:top center"
+              >
+            </div>
+            <div class="about__img-accent">
+              <img
+                src="assets/img-sport.png"
+                alt="Elena Voss — active lifestyle shot"
+                loading="lazy" width="300" height="400"
+                style="object-position:top center"
+              >
+            </div>
+            <div class="about__tag">Elite Model Management</div>
+          </div>
+
+          <!-- Right side: Text content -->
+          <div class="about__text js-reveal-right">
+            <p class="section__label">About</p>
+            <h2 id="about-heading" class="section__heading">
+              The Architecture<br>of <em>Movement</em>
+            </h2>
+            <div class="body-text" style="margin-top:1.8rem">
+              <p>Born in Berlin, raised between the city's Brutalist architecture and its vibrant underground art scene, Elena's aesthetic is a study in contrasts — the structural precision of a tailored blazer meeting the ethereal softness of fine tulle.</p>
+              <p>Often described by collaborators as <em style="font-family:var(--serif);font-style:italic;color:var(--gold)">"The Liquid Muse,"</em> her work is grounded in a decade of classical movement training. She doesn't just pose — she interprets.</p>
+            </div>
+
+            <!-- Model specifications -->
+            <div class="specs" style="margin-top:2.5rem">
+              <div class="specs__row"><span class="specs__key">Height</span>       <span class="specs__val">5'10" / 178 cm</span></div>
+              <div class="specs__row"><span class="specs__key">Bust</span>          <span class="specs__val">32"</span></div>
+              <div class="specs__row"><span class="specs__key">Waist</span>         <span class="specs__val">24"</span></div>
+              <div class="specs__row"><span class="specs__key">Hips</span>          <span class="specs__val">34"</span></div>
+              <div class="specs__row"><span class="specs__key">Eyes</span>          <span class="specs__val">Green</span></div>
+              <div class="specs__row"><span class="specs__key">Agency</span>        <span class="specs__val">Elite Model Management</span></div>
+            </div>
+
+            <!-- Call to action button -->
+            <div style="margin-top:2.5rem">
+              <a href="story.html" class="nav__cta cursor-target"
+                 style="display:inline-block;color:var(--ink);border:1px solid var(--border);padding:.6rem 1.8rem;font-size:var(--t-xs);font-weight:400;letter-spacing:.2em;text-transform:uppercase;transition:background .3s,color .3s">
+                Read Full Story
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════════════════════════
+           SECTION 3: PORTFOLIO
+      ═══════════════════════════════════════════════════════════════ -->
+      <section id="portfolio" class="section portfolio section--dark" aria-labelledby="portfolio-heading">
+
+        <!-- Header with filter buttons -->
+        <div class="port-header">
+          <div class="js-reveal">
+            <p class="section__label">Portfolio</p>
+            <h2 id="portfolio-heading" class="section__heading">Selected <em>Work</em></h2>
+          </div>
+          <div class="port-filters js-reveal" data-delay=".1" role="group" aria-label="Filter portfolio">
+            <button class="port-filter active" data-filter="all">All</button>
+            <button class="port-filter" data-filter="editorial">Editorial</button>
+            <button class="port-filter" data-filter="runway">Runway</button>
+            <button class="port-filter" data-filter="commercial">Commercial</button>
+          </div>
+        </div>
+
+        <!-- Bento grid layout -->
+        <div class="bento js-reveal" data-delay=".15">
+          <div class="bento__cell bento__cell--1" data-category="editorial">
+            <img src="assets/img-editorial.png" alt="Autumn Silence editorial" loading="lazy" style="object-position:top center">
+            <div class="bento__cap">
+              <div class="cap__title">Autumn Silence</div>
+              <div class="cap__sub">Editorial · Vogue Italia</div>
+            </div>
+          </div>
+          <div class="bento__cell bento__cell--2" data-category="runway">
+            <img src="assets/img-bw-portrait.png" alt="FW Collection runway" loading="lazy" style="object-position:top center">
+            <div class="bento__cap">
+              <div class="cap__title">FW Collection</div>
+              <div class="cap__sub">Runway · Paris Fashion Week</div>
+            </div>
+          </div>
+          <div class="bento__cell bento__cell--3" data-category="commercial">
+            <img src="assets/img-sport.png" alt="Lumière commercial" loading="lazy" style="object-position:top center">
+            <div class="bento__cap">
+              <div class="cap__title">Lumière</div>
+              <div class="cap__sub">Campaign · L'Oréal Paris</div>
+            </div>
+          </div>
+          <div class="bento__cell bento__cell--4" data-category="editorial">
+            <img src="assets/img-sport.png" alt="Night Geometry editorial" loading="lazy" style="object-position:top center">
+            <div class="bento__cap">
+              <div class="cap__title">Night Geometry</div>
+              <div class="cap__sub">Editorial · Harper's Bazaar</div>
+            </div>
+          </div>
+          <div class="bento__cell bento__cell--5" data-category="runway">
+            <img src="assets/cover.png" alt="SS25 runway" loading="lazy" style="object-position:top center">
+            <div class="bento__cap">
+              <div class="cap__title">SS25 Show</div>
+              <div class="cap__sub">Runway · Milan Fashion Week</div>
+            </div>
+          </div>
+          <div class="bento__cell bento__cell--6" data-category="commercial">
+            <img src="assets/img-nature.png" alt="Desert Rose campaign" loading="lazy" style="object-position:top center">
+            <div class="bento__cap">
+              <div class="cap__title">Desert rose</div>
+              <div class="cap__sub">Campaign · Dior Beauty</div>
+            </div>
+          </div>
+          <div class="bento__cell bento__cell--7" data-category="editorial">
+            <img src="assets/img-bw-portrait.png" alt="Noir editorial" loading="lazy" style="object-position:top center">
+            <div class="bento__cap">
+              <div class="cap__title">Noir</div>
+              <div class="cap__sub">Editorial · W Magazine</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════════════════════════
+           SECTION 4: FEATURED EDITORIALS
+      ═══════════════════════════════════════════════════════════════ -->
+      <section class="section" aria-labelledby="editorial-heading">
+        <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:1rem;margin-bottom:3.5rem">
+          <div class="js-reveal">
+            <p class="section__label">Recent Work</p>
+            <h2 id="editorial-heading" class="section__heading">Featured <em>Editorials</em></h2>
+          </div>
+          <a href="story.html" class="nav__cta cursor-target js-reveal"
+             style="color:var(--ink);border-color:var(--border)">All Work</a>
+        </div>
+
+        <!-- Editorial cards grid -->
+        <div class="ed-grid" data-stagger=".ed-card">
+          <article class="ed-card js-reveal" data-delay=".05">
+            <div class="ed-card__img cursor-target">
+              <img src="assets/cover.png" alt="Golden Hours editorial" loading="lazy" width="400" height="555" style="object-position:top center">
+            </div>
+            <div class="ed-card__info">
+              <div class="ed-card__num">01</div>
+              <h3 class="ed-card__title">Golden Hours</h3>
+              <p class="ed-card__meta">Vogue Germany · Spring 2024</p>
+            </div>
+          </article>
+          <article class="ed-card js-reveal" data-delay=".12">
+            <div class="ed-card__img cursor-target">
+              <img src="assets/img-editorial.png" alt="Shadow Play editorial" loading="lazy" width="400" height="555" style="object-position:top center">
+            </div>
+            <div class="ed-card__info">
+              <div class="ed-card__num">02</div>
+              <h3 class="ed-card__title">Shadow Play</h3>
+              <p class="ed-card__meta">Elle France · Winter 2024</p>
+            </div>
+          </article>
+          <article class="ed-card js-reveal" data-delay=".19">
+            <div class="ed-card__img cursor-target">
+              <img src="assets/img-sport.png" alt="White Noise editorial" loading="lazy" width="400" height="555" style="object-position:top center">
+            </div>
+            <div class="ed-card__info">
+              <div class="ed-card__num">03</div>
+              <h3 class="ed-card__title">White Noise</h3>
+              <p class="ed-card__meta">Harper's Bazaar · FW 2024</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════════════════════════
+           SECTION 5: FEATURED BRANDS
+      ═══════════════════════════════════════════════════════════════ -->
+      <div class="brands js-reveal" role="list" aria-label="Featured brands">
+        <div class="brand cursor-target" role="listitem"><div class="brand__name">Dior</div></div>
+        <div class="brand cursor-target" role="listitem"><div class="brand__name">Chanel</div></div>
+        <div class="brand cursor-target" role="listitem"><div class="brand__name">Gucci</div></div>
+        <div class="brand cursor-target" role="listitem"><div class="brand__name">Valentino</div></div>
+        <div class="brand cursor-target" role="listitem"><div class="brand__name">Prada</div></div>
+        <div class="brand cursor-target" role="listitem"><div class="brand__name">Balenciaga</div></div>
+        <div class="brand cursor-target" role="listitem"><div class="brand__name">Fendi</div></div>
+      </div>
+
+      <!-- ═══════════════════════════════════════════════════════════════
+           SECTION 6: STATISTICS
+      ═══════════════════════════════════════════════════════════════ -->
+      <div class="stats js-reveal" id="stats" aria-label="Model statistics">
+        <div class="stats__inner" data-stagger=".stats__item">
+          <div class="stats__item">
+            <span class="stats__num" data-count="10" data-suffix="+">10+</span>
+            <span class="stats__label">Years Experience</span>
+          </div>
+          <div class="stats__item">
+            <span class="stats__num" data-count="40" data-suffix="+">40+</span>
+            <span class="stats__label">Global Brands</span>
+          </div>
+          <div class="stats__item">
+            <span class="stats__num" data-count="120" data-suffix="">120</span>
+            <span class="stats__label">Campaigns</span>
+          </div>
+          <div class="stats__item">
+            <span class="stats__num" data-count="15" data-suffix="">15</span>
+            <span class="stats__label">Countries</span>
+          </div>
+          <div class="stats__item">
+            <span class="stats__num" style="font-family:var(--serif);font-size:var(--t-xl)">5'10"</span>
+            <span class="stats__label">Height</span>
+          </div>
+          <div class="stats__item">
+            <span class="stats__num" style="font-family:var(--serif);font-size:var(--t-xl)">32·24·34</span>
+            <span class="stats__label">Measurements</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ═══════════════════════════════════════════════════════════════
+           SECTION 7: QUOTE BAND
+      ═══════════════════════════════════════════════════════════════ -->
+      <div class="quote-band js-reveal" role="blockquote">
+        <p class="quote-band__text">"I view every campaign as a dialogue between the light, the fabric, and the viewer. My job is to ensure that dialogue is honest, provocative, and impossible to look away from."</p>
+        <p class="quote-band__attr">— Elena Voss</p>
+      </div>
+
+      <!-- ═══════════════════════════════════════════════════════════════
+           SECTION 8: CONTACT
+      ═══════════════════════════════════════════════════════════════ -->
+      <section id="contact" class="section" aria-labelledby="contact-heading">
+        <div class="contact__grid">
+
+          <!-- Left side: Contact information -->
+          <div class="js-reveal-left">
+            <p class="section__label">Get in Touch</p>
+            <h2 id="contact-heading" class="section__heading">Let's Create<br><em>Together</em></h2>
+            <div class="body-text" style="margin-top:1.8rem;max-width:380px">
+              <p>Available for editorial, commercial, and runway bookings worldwide. All enquiries receive a response within 24 hours.</p>
+            </div>
+            <nav class="c-links" aria-label="Contact details">
+              <span class="c-link"><span class="c-link__bar"></span><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="9af8f5f5f1f3f4fddafff6fff4fbecf5e9e9b4f9f5f7">elena.voss@email.com</a></span>
+              <span class="c-link"><span class="c-link__bar"></span>+44 207 000 0000</span>
+              <span class="c-link"><span class="c-link__bar"></span>Elite Model Management, London</span>
+            </nav>
+            <div class="c-socials" aria-label="Social media">
+              <span class="c-social cursor-target">Instagram</span>
+              <span class="c-social cursor-target">Pinterest</span>
+              <span class="c-social cursor-target">LinkedIn</span>
+            </div>
+          </div>
+
+          <!-- Right side: Contact form -->
+          <form class="js-reveal-right" onsubmit="return false" aria-label="Booking enquiry form">
+            <div class="form__row">
+              <div class="form__group">
+                <label class="form__label" for="f-first">First Name</label>
+                <input class="form__field" id="f-first" type="text" placeholder="Jane" autocomplete="given-name">
+              </div>
+              <div class="form__group">
+                <label class="form__label" for="f-last">Last Name</label>
+                <input class="form__field" id="f-last" type="text" placeholder="Smith" autocomplete="family-name">
+              </div>
+            </div>
+            <div class="form__group">
+              <label class="form__label" for="f-email">Email</label>
+              <input class="form__field" id="f-email" type="email" placeholder="jane@agency.com" autocomplete="email">
+            </div>
+            <div class="form__group">
+              <label class="form__label" for="f-type">Project Type</label>
+              <input class="form__field" id="f-type" type="text" placeholder="Editorial, Runway, Commercial…">
+            </div>
+            <div class="form__group">
+              <label class="form__label" for="f-msg">Message</label>
+              <textarea class="form__field" id="f-msg" placeholder="Tell me about your project…"></textarea>
+            </div>
+            <button class="btn-submit cursor-target" id="btn-send" type="submit">Send Inquiry</button>
+          </form>
+
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════════════════════════
+           FOOTER
+      ═══════════════════════════════════════════════════════════════ -->
+      <footer role="contentinfo">
+        <div class="footer__brand">Elena Voss<sup>®</sup></div>
+        <p class="footer__copy">© 2024 Elena Voss. All rights reserved.</p>
+        <nav class="footer__links" aria-label="Footer navigation">
+          <a href="#about">About</a>
+          <a href="#portfolio">Portfolio</a>
+          <a href="story.html">Story</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </footer>
+
+    </main>
+    <!-- End of Barba container -->
+  </div>
+  <!-- End of Barba wrapper -->
+
+  <!-- ══════════════════════════════════════════════════════════════
+       SCRIPTS - Load in order
+  ══════════════════════════════════════════════════════════════ -->
+  <!-- GSAP library -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <!-- ScrollTrigger plugin for scroll-based animations -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <!-- TextPlugin for text animations -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/TextPlugin.min.js"></script>
+  <!-- Barba.js for page transitions -->
+  <script src="https://cdn.jsdelivr.net/npm/@barba/core@2.9.7/dist/barba.umd.min.js"></script>
+  <!-- Main application script -->
+  <script src="main.js"></script>
+
+</body>
+</html>

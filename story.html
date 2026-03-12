@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The Story of Elena Voss — The Architecture of Movement. Fashion model based in London and New York.">
+  <title>The Story — Elena Voss</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="story.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body data-page="story">
+
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+
+  <div id="barba-curtain" class="barba-curtain" aria-hidden="true"></div>
+
+  <div id="menu-overlay" class="menu-overlay" role="dialog" aria-modal="true">
+    <a href="index.html" class="menu-overlay__item"><span>Home</span></a>
+    <a href="index.html#about" class="menu-overlay__item"><span>About</span></a>
+    <a href="index.html#portfolio" class="menu-overlay__item"><span>Portfolio</span></a>
+    <a href="index.html#contact" class="menu-overlay__item"><span>Contact</span></a>
+    <a href="story.html" class="menu-overlay__item"><span>The Story</span></a>
+    <div class="menu-overlay__socials">
+      <span>Instagram</span>
+      <span>Pinterest</span>
+      <span>Booking</span>
+    </div>
+  </div>
+
+  <div data-barba="wrapper">
+    <main data-barba="container" data-barba-namespace="story">
+
+      <nav id="main-nav" class="nav dark-nav" aria-label="Main navigation">
+        <div class="nav__left">
+          <a href="index.html" class="nav__link">Home</a>
+          <a href="index.html#portfolio" class="nav__link">Portfolio</a>
+          <a href="index.html#contact" class="nav__link">Contact</a>
+        </div>
+        <a href="index.html" class="nav__brand">Elena Voss<sup>®</sup></a>
+        <div class="nav__right">
+          <a href="index.html#contact" class="nav__cta cursor-target">Book Now</a>
+          <button class="nav__ham" id="ham-btn" aria-label="Toggle menu" aria-expanded="false">
+            <span></span><span></span>
+          </button>
+        </div>
+      </nav>
+
+      <header class="story-hero" aria-label="Story hero">
+        <div class="story-hero__bg" role="img" aria-label="Elena Voss editorial background">
+          <img src="assets/img-editorial.png" alt="Elena Voss — hero portrait" loading="eager" width="1400" height="900">
+        </div>
+        <div class="story-hero__overlay" aria-hidden="true"></div>
+        <div class="story-hero__content js-reveal">
+          <p class="story-hero__eyebrow">The Narrative of Elena Voss</p>
+          <h1 class="story-hero__title">
+            The Architecture<br>of <em>Movement</em>
+          </h1>
+          <p class="story-hero__sub">A decade of precision, artistry, and an uncompromising refusal to be categorised.</p>
+        </div>
+      </header>
+
+      <section class="narrative__section" aria-labelledby="ch1-heading">
+        <div class="narrative__grid">
+          <div class="narrative__img-col narrative__img-col--left js-reveal-left">
+            <div class="narrative__chapter-num" aria-hidden="true">01</div>
+            <div class="narrative__img cursor-target">
+              <img src="assets/img-bw-portrait.png" alt="Elena Voss — portrait chapter one" loading="lazy" width="600" height="800">
+              <div class="narrative__img-label">Berlin · Origin</div>
+            </div>
+          </div>
+
+          <div class="narrative__txt-col--right js-reveal-right">
+            <div class="chapter-head">
+              <span class="chapter-head__label">Chapter One</span>
+              <div class="chapter-head__line"></div>
+            </div>
+            <p class="section__label">The Beginning</p>
+            <h2 id="ch1-heading" class="section__heading">
+              A New<br><em>Opening</em>
+            </h2>
+            <div class="body-text body-text--mt">
+              <p>Elena Voss didn't enter the fashion world through a door; she created a new opening. Raised in the shadows of Berlin's Brutalist architecture and the vibrant fluidity of its underground art scene, Elena's aesthetic is a study in contrasts.</p>
+              <p>She possesses the rare ability to mirror the structural precision of a tailored blazer while maintaining the ethereal softness of fine tulle — opposites held in a single frame.</p>
+            </div>
+            <div class="nar-blockquote">
+              <p>Often described by collaborators as "The Liquid Muse," Elena's work is grounded in a decade of classical movement training.</p>
+              <footer>— Creative Director, Vogue Italia</footer>
+            </div>
+            <div class="body-text">
+              <p>This allows her to treat the studio floor like a stage, turning a standard editorial shoot into a choreographed performance. She doesn't just "pose" — she interprets the garment's intent, translating a designer's vision into a visceral, visual language.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="full-bleed js-reveal" role="img" aria-label="Elena Voss full editorial spread">
+        <img src="assets/img-hero.jpg" alt="Elena Voss editorial spread" loading="lazy" width="1600" height="500">
+        <div class="full-bleed__overlay" aria-hidden="true"></div>
+        <div class="full-bleed__text" aria-hidden="true">
+          A Portfolio<br>of <em>Purpose</em>
+        </div>
+      </div>
+
+      <section class="narrative__section narrative__section--dark" aria-labelledby="ch2-heading">
+        <div class="narrative__grid">
+          <div class="narrative__txt-col--left js-reveal-left">
+            <div class="chapter-head">
+              <span class="chapter-head__label">Chapter Two</span>
+              <div class="chapter-head__line"></div>
+            </div>
+            <p class="section__label">Portfolio of Purpose</p>
+            <h2 id="ch2-heading" class="section__heading">
+              The Global<br><em>Runway</em>
+            </h2>
+            <div class="body-text body-text--mt">
+              <p>Elena's career is defined by a refusal to be categorized. From the high-gloss runways of Paris and Milan to the raw, unfiltered lens of independent street-style photography, her presence is a constant.</p>
+            </div>
+            <ul class="narrative__list narrative__list--mt">
+              <li><strong>The Editorial Edge:</strong> Featured in the pages of Vogue, Harper's Bazaar, and Numéro, Elena has become a favourite for photographers seeking a model who can carry a narrative without saying a word.</li>
+              <li><strong>The Global Runway:</strong> Having walked for the world's most storied fashion houses, she brings a grounded, commanding energy to the catwalk that demands attention.</li>
+              <li><strong>The Sustainable Shift:</strong> A vocal advocate for conscious consumption, Elena prioritises partnerships with brands that are redefining the future of ethical luxury.</li>
+            </ul>
+          </div>
+
+          <div class="narrative__img-col narrative__img-col--right js-reveal-right">
+            <div class="narrative__chapter-num" aria-hidden="true">02</div>
+            <div class="narrative__img cursor-target">
+              <img src="assets/img-sport.png" alt="Elena Voss — runway chapter two" loading="lazy" width="600" height="800">
+              <div class="narrative__img-label narrative__img-label--gold">Paris · Milan</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="narrative__section section--ivory" aria-labelledby="collab-heading">
+        <div class="js-reveal collab-header-wrap">
+          <p class="section__label">Collaboration</p>
+          <h2 id="collab-heading" class="section__heading">Three <em>Dimensions</em></h2>
+        </div>
+        <div class="collab-grid js-reveal" data-delay=".1">
+          <div class="collab-item">
+            <div class="collab-item__icon"></div>
+            <h3 class="collab-item__title">The Editorial Edge</h3>
+            <p class="collab-item__body">Vogue, Harper's Bazaar, Numéro. Elena brings a rare narrative fluency to the page — a model who tells stories in silence.</p>
+          </div>
+          <div class="collab-item">
+            <div class="collab-item__icon"></div>
+            <h3 class="collab-item__title">The Global Runway</h3>
+            <p class="collab-item__body">From Dior to Valentino, Elena's runway presence is defined by a commanding, grounded energy that stops audiences mid-applause.</p>
+          </div>
+          <div class="collab-item">
+            <div class="collab-item__icon"></div>
+            <h3 class="collab-item__title">The Sustainable Shift</h3>
+            <p class="collab-item__body">An advocate for ethical luxury, Elena carefully selects brand partnerships that align with a vision for a more conscious fashion future.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="narrative__section" aria-labelledby="ch3-heading">
+        <div class="narrative__grid">
+          <div class="narrative__img-col narrative__img-col--left js-reveal-left">
+            <div class="narrative__chapter-num" aria-hidden="true">03</div>
+            <div class="narrative__img narrative__img--stacked-main cursor-target">
+              <img src="assets/img-editorial.png" alt="Elena Voss — editorial chapter three" loading="lazy" width="600" height="800">
+            </div>
+            <div class="narrative__img narrative__img--offset-accent cursor-target">
+              <img src="assets/img-bw-portrait.png" alt="Elena Voss — campaign chapter three" loading="lazy" width="400" height="500">
+            </div>
+          </div>
+
+          <div class="narrative__txt-col--right js-reveal-right">
+            <div class="chapter-head">
+              <span class="chapter-head__label">Chapter Three</span>
+              <div class="chapter-head__line"></div>
+            </div>
+            <p class="section__label">Philosophy</p>
+            <h2 id="ch3-heading" class="section__heading">
+              Beyond<br>the <em>Frame</em>
+            </h2>
+            <div class="body-text body-text--mt">
+              <p>For Elena, fashion is the most intimate form of communication. It is the skin we choose.</p>
+              <p>Off-camera, Elena is a creative consultant and a student of film, constantly drawing inspiration from the cinematic greats to refine her sense of timing and expression. She remains a perpetual student of the "new," always looking for the next boundary to break.</p>
+            </div>
+
+            <div class="pull-quote pull-quote--spacing">
+              <p>"I view every campaign as a dialogue between the light, the fabric, and the viewer. My job is to ensure that dialogue is honest, provocative, and impossible to look away from."</p>
+            </div>
+
+            <div class="body-text">
+              <p>Elena is currently based between London and New York, available for worldwide travel for projects that value innovation, artistry, and a fearless approach to style.</p>
+            </div>
+
+            <div class="stats-container">
+              <div class="stat-item">
+                <div class="stat-value">5'10"</div>
+                <div class="stat-label">Height</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-value">32"</div>
+                <div class="stat-label">Bust</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-value">24"</div>
+                <div class="stat-label">Waist</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-value">34"</div>
+                <div class="stat-label">Hips</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-value">Green</div>
+                <div class="stat-label">Eyes</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="signature-wrap js-reveal" aria-label="Elena Voss handwritten signature">
+        <p>Elena Voss</p>
+        <svg class="signature-svg" viewBox="0 0 440 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path class="signature-path" d="M 20 30 L 20 90 M 20 30 L 55 30 M 20 60 L 48 60 M 20 90 L 55 90"/>
+          <path class="signature-path" d="M 70 20 L 70 90"/>
+          <path class="signature-path" d="M 86 62 Q 88 62 120 62 Q 122 48 103 44 Q 86 44 86 60 Q 87 80 104 82 Q 118 83 122 74"/>
+          <path class="signature-path" d="M 135 80 L 135 50 Q 135 40 145 40 Q 160 40 160 55 L 160 80"/>
+          <path class="signature-path" d="M 195 90 L 195 60 Q 195 50 180 50 Q 165 50 165 65 Q 165 80 180 80 Q 195 80 195 90"/> 
+          <path class="signature-path" d="M 225 35 L 245 85 L 265 35"/>
+          <path class="signature-path" d="M 280 62 Q 280 42 295 42 Q 310 42 310 62 Q 310 82 295 82 Q 280 82 280 62"/>
+          <path class="signature-path" d="M 328 48 Q 318 42 313 52 Q 309 60 322 62 Q 335 64 331 74 Q 327 84 315 80"/>
+          <path class="signature-path" d="M 353 48 Q 343 42 338 52 Q 334 60 347 62 Q 360 64 356 74 Q 352 84 340 80"/>
+          <path class="signature-path" d="M 15 105 Q 120 115 220 108 Q 310 102 425 110" stroke-width="1"/>
+          <circle class="signature-path" cx="430" cy="110" r="2" fill="var(--gold)" stroke="none"/>
+        </svg>
+      </div>
+
+      <div class="quote-band js-reveal" role="blockquote">
+        <p class="quote-band__text">"Fashion is not something that exists in dresses only. Fashion is in the sky, in the street — it has to do with ideas, the way we live, what is happening."</p>
+        <p class="quote-band__attr">— Coco Chanel</p>
+      </div>
+
+      <section class="section section--ivory cta-section" aria-labelledby="cta-heading">
+        <div class="js-reveal">
+          <p class="section__label">Collaboration</p>
+          <h2 id="cta-heading" class="section__heading">
+            Available for<br><em>Worldwide Projects</em>
+          </h2>
+          <div class="body-text cta-body-text">
+            <p>Elena is currently based between London and New York — available for worldwide travel for projects that value innovation, artistry, and a fearless approach to style.</p>
+          </div>
+          <div class="cta-btn-group">
+            <a href="index.html#contact" class="btn-submit btn-submit--link cursor-target">Get in Touch</a>
+            <a href="index.html" class="nav__cta btn-secondary--link cursor-target">Back to Home</a>
+          </div>
+        </div>
+      </section>
+
+      <footer role="contentinfo">
+        <div class="footer__brand">Elena Voss<sup>®</sup></div>
+        <p class="footer__copy">© 2024 Elena Voss. All rights reserved.</p>
+        <nav class="footer__links" aria-label="Footer navigation">
+          <a href="index.html">Home</a>
+          <a href="index.html#portfolio">Portfolio</a>
+          <a href="story.html">Story</a>
+          <a href="index.html#contact">Contact</a>
+        </nav>
+      </footer>
+
+    </main>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/TextPlugin.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@barba/core@2.9.7/dist/barba.umd.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,252 @@
+
+    /* Story-specific overrides */
+    body { background:var(--white); }
+
+    /* Narrative text blockquote */
+    .nar-blockquote {
+      position:relative;
+      padding:2.5rem 2.5rem 2.5rem 3rem;
+      margin:2.5rem 0;
+    }
+    .nar-blockquote::before {
+      content:'"';
+      font-family:var(--serif); font-size:8rem; font-weight:300;
+      color:var(--gold-dim); line-height:1;
+      position:absolute; top:-.5rem; left:.5rem;
+    }
+    .nar-blockquote p {
+      font-family:var(--serif); font-style:italic;
+      font-size:var(--t-lg); font-weight:300;
+      color:var(--ink); line-height:1.55;
+    }
+    .nar-blockquote footer {
+      background:none; padding:0;
+      border:none; margin-top:1rem;
+      font-size:var(--t-xs); font-weight:300;
+      letter-spacing:.2em; text-transform:uppercase;
+      color:var(--dim);
+    }
+
+    /* Chapter header stripe */
+    .chapter-head {
+      display:flex; align-items:center; gap:1.5rem;
+      margin-bottom:2.5rem;
+    }
+    .chapter-head__line {
+      flex:1; height:1px; background:var(--border);
+    }
+    .chapter-head__label {
+      font-size:var(--t-xs); font-weight:300;
+      letter-spacing:.35em; text-transform:uppercase; color:var(--dim);
+      white-space:nowrap;
+    }
+
+    /* Dark narrative section */
+    .narrative__section--dark {
+      background:var(--charcoal);
+    }
+    .narrative__section--dark .section__label { color:var(--gold-lt); }
+    .narrative__section--dark .section__heading { color:var(--white); }
+    .narrative__section--dark .body-text { color:rgba(249,246,241,.6); }
+    .narrative__section--dark .narrative__chapter-num { color:rgba(249,246,241,.04); }
+    .narrative__section--dark .narrative__tagline { color:var(--gold-lt); }
+    .narrative__section--dark .narrative__list li { color:rgba(249,246,241,.6); }
+    .narrative__section--dark .narrative__list li strong { color:var(--white); }
+    .narrative__section--dark .nar-blockquote::before { color:rgba(184,146,74,.15); }
+    .narrative__section--dark .nar-blockquote p { color:var(--white); }
+    .narrative__section--dark .nar-blockquote footer { color:rgba(249,246,241,.3); }
+    .narrative__section--dark .pull-quote {
+      background:rgba(249,246,241,.04);
+      border-color:var(--gold);
+    }
+    .narrative__section--dark .pull-quote p { color:var(--white); }
+
+    /* Full-bleed image divider */
+    .full-bleed {
+      aspect-ratio:16/5; overflow:hidden; position:relative;
+    }
+    .full-bleed img {
+      width:100%; height:100%;
+      object-fit:cover; object-position:center 30%;
+    }
+    .full-bleed__overlay {
+      position:absolute; inset:0;
+      background:linear-gradient(to right,
+        rgba(20,18,16,.7) 0%,
+        rgba(20,18,16,.2) 50%,
+        transparent 100%);
+    }
+    .full-bleed__text {
+      position:absolute; top:50%; left:5vw;
+      transform:translateY(-50%);
+      font-family:var(--serif);
+      font-size:var(--t-3xl); font-weight:300;
+      color:var(--white); line-height:.9;
+    }
+    .full-bleed__text em { font-style:italic; color:var(--gold-lt); }
+
+    /* Collaboration grid */
+    .collab-grid {
+      display:grid; grid-template-columns:repeat(3,1fr);
+      gap:1px; margin-top:3rem;
+      border:1px solid var(--border);
+    }
+    .collab-item {
+      padding:2rem 1.5rem;
+      border-right:1px solid var(--border);
+      transition:background .3s;
+    }
+    .collab-item:last-child { border-right:none; }
+    .collab-item:hover { background:var(--ivory); }
+    .collab-item__icon {
+      width:32px; height:1px; background:var(--gold); margin-bottom:1.2rem;
+    }
+    .collab-item__title {
+      font-family:var(--serif); font-size:var(--t-md);
+      font-weight:400; color:var(--ink); margin-bottom:.6rem;
+    }
+    .collab-item__body {
+      font-size:var(--t-sm); font-weight:300;
+      color:var(--mid); line-height:1.7;
+    }
+    @media (max-width:768px) {
+      .collab-grid { grid-template-columns:1fr; }
+      .collab-item { border-right:none; border-bottom:1px solid var(--border); }
+      .full-bleed { aspect-ratio:4/3; }
+      .full-bleed__text { font-size:var(--t-2xl); }
+    }
+
+    /* Chapter 1 & 3 Text Column Spacing */
+.narrative__txt-col--right.js-reveal-right {
+    padding: 2rem 0;
+}
+
+.body-text--mt {
+    margin-top: 1.8rem;
+}
+
+/* Chapter 2 Custom Styles (Dark Section) */
+.narrative__section--dark .chapter-head__label {
+    color: rgba(249, 246, 241, .3);
+}
+
+.narrative__section--dark .chapter-head__line {
+    background: rgba(249, 246, 241, .08);
+}
+
+.narrative__list--mt {
+    margin-top: 1.8rem;
+}
+
+.narrative__img-label--gold {
+    background: var(--gold-lt);
+    color: var(--ink);
+}
+
+/* Chapter 3 Specific Layouts */
+.collab-header-wrap {
+    max-width: 760px;
+}
+
+.collab-grid--delay {
+    /* Ovaj delay se obično rješava kroz JS data-attribute, 
+       ali ovdje ga definiramo ako zatreba za CSS transition */
+    transition-delay: 0.1s;
+}
+
+.narrative__img--stacked-main {
+    margin-bottom: 1rem;
+}
+
+.narrative__img--stacked-main img {
+    object-position: top center;
+}
+
+.narrative__img--offset-accent {
+    width: 65%;
+    margin-left: auto;
+    margin-top: -4rem;
+    position: relative;
+    z-index: 2;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, .15);
+}
+
+.narrative__img--offset-accent img {
+    object-position: top center;
+}
+
+.pull-quote--spacing {
+    margin: 2.5rem 0;
+}
+
+/* Stats Section */
+.stats-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem 3rem;
+    margin-top: 2.5rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--border);
+}
+
+.stat-item {
+    border-left: 2px solid var(--gold);
+    padding-left: 1rem;
+}
+
+.stat-value {
+    font-family: var(--serif);
+    font-size: var(--t-xl);
+    font-weight: 400;
+    line-height: 1;
+}
+
+.stat-label {
+    font-size: var(--t-xs);
+    letter-spacing: .2em;
+    text-transform: uppercase;
+    color: var(--dim);
+    margin-top: .3rem;
+}
+
+/* Contact CTA Section */
+.cta-section {
+    text-align: center;
+    padding: 7rem 5vw;
+}
+
+.cta-section .section__label {
+    text-align: center;
+}
+
+.cta-section .section__heading {
+    font-size: var(--t-2xl);
+    text-align: center;
+}
+
+.cta-body-text {
+    max-width: 480px;
+    margin: 1.8rem auto 3rem;
+    text-align: center;
+}
+
+.cta-btn-group {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.btn-submit--link {
+    display: inline-block;
+    text-decoration: none;
+    padding: 1rem 3rem;
+}
+
+.btn-secondary--link {
+    display: inline-block;
+    color: var(--ink);
+    border-color: var(--border);
+    padding: 1rem 3rem;
+    margin-top:.5rem;
+}
