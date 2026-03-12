@@ -242,11 +242,3 @@
     text-decoration: none;
     padding: 1rem 3rem;
 }
-
-.btn-secondary--link {
-    display: inline-block;
-    color: var(--ink);
-    border-color: var(--border);
-    padding: 1rem 3rem;
-    margin-top:.5rem;
-}

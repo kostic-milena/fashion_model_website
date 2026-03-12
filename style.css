@@ -280,6 +280,15 @@ button {
 .loader__name span { display:inline-block; }
 .loader__bar-wrap { width:160px; height:1px; background:rgba(249,246,241,.1); }
 .loader__bar { height:100%; width:0; background:var(--gold); }
+/* Loader percentage text styling */
+.loader__pct {
+  font-size:0.65rem;
+  letter-spacing:0.3em;
+  color:rgba(249,246,241,0.35);
+  font-family:var(--sans);
+  font-weight:300;
+  margin-top:0.2rem;
+}
 
 /* Barba transition curtain */
 .barba-curtain {
@@ -341,6 +350,10 @@ button {
 }
 .hero__side { flex-shrink:0; }
 .hero__side--right { text-align:right; }
+/* Right side caption alignment */
+.hero__side--right .hero__caption {
+  text-align:right;
+}
 .hero__caption {
   font-size:var(--t-xs); font-weight:300;
   letter-spacing:.3em; text-transform:uppercase;
@@ -472,7 +485,8 @@ button {
   overflow:hidden;
 }
 .about__img-main img {
-  width:100%; height:100%; object-fit:cover; object-position:top;
+  width:100%; height:100%; object-fit:cover; 
+  object-position:top center; /* Specific positioning for main street portrait */
   transition:transform 1s var(--ease);
 }
 .about__img-main:hover img { transform:scale(1.04); }
@@ -483,7 +497,8 @@ button {
   box-shadow:0 20px 60px rgba(0,0,0,.2);
 }
 .about__img-accent img {
-  width:100%; height:100%; object-fit:cover; object-position:top;
+  width:100%; height:100%; object-fit:cover; 
+  object-position:top center; /* Specific positioning for accent sport image */
 }
 .about__tag {
   position:absolute; top:2rem; left:0;
@@ -495,6 +510,12 @@ button {
 
 .about__text { }
 .about__text .body-text { margin-top:1.8rem; }
+/* Liquid Muse quote styling */
+.about__text .body-text em {
+  font-family:var(--serif);
+  font-style:italic;
+  color:var(--gold);
+}
 
 .specs { margin-top:2.5rem; border-top:1px solid var(--border); }
 .specs__row {
@@ -508,6 +529,22 @@ button {
 .specs__val {
   font-family:var(--serif); font-size:var(--t-md);
   font-weight:400; color:var(--ink);
+}
+
+/* Read Full Story button wrapper and styling */
+.about__text .nav__cta-wrapper {
+  margin-top:2.5rem;
+}
+.about__text .nav__cta {
+  display:inline-block;
+  color:var(--ink);
+  border:1px solid var(--border);
+  padding:0.6rem 1.8rem;
+  font-size:var(--t-xs);
+  font-weight:400;
+  letter-spacing:0.2em;
+  text-transform:uppercase;
+  transition:background 0.3s, color 0.3s;
 }
 
 /* ─────────────────────────────────────
@@ -547,7 +584,8 @@ button {
 }
 .bento__cell img {
   width:100%; height:100%;
-  object-fit:cover; object-position:top center;
+  object-fit:cover; 
+  object-position:top center; /* All bento images positioned top center */
   display:block;
   transition:transform 1s var(--ease);
 }
@@ -591,13 +629,28 @@ button {
   display:grid; grid-template-columns:repeat(3,1fr);
   gap:2px; margin-top:3.5rem;
 }
+/* Section header layout for Featured Editorials */
+.ed-header-flex {
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-end;
+  flex-wrap:wrap;
+  gap:1rem;
+  margin-bottom:3.5rem;
+}
+/* All Work button styling */
+.ed-header-flex .nav__cta {
+  color:var(--ink);
+  border-color:var(--border);
+}
 .ed-card { overflow:hidden; }
 .ed-card__img {
   aspect-ratio:3/4; overflow:hidden;
 }
 .ed-card__img img {
   width:100%; height:100%;
-  object-fit:cover; object-position:top;
+  object-fit:cover; 
+  object-position:top center; /* Editorial card images positioned top center */
   transition:transform .8s var(--ease);
 }
 .ed-card:hover .ed-card__img img { transform:scale(1.05); }
@@ -660,6 +713,16 @@ button {
   font-family:var(--serif); font-size:var(--t-xl);
   font-weight:400; line-height:1; color:var(--ink);
 }
+/* Height statistic - serif font */
+.stats__item:nth-child(5) .stats__num {
+  font-family:var(--serif);
+  font-size:var(--t-xl);
+}
+/* Measurements statistic - serif font */
+.stats__item:nth-child(6) .stats__num {
+  font-family:var(--serif);
+  font-size:var(--t-xl);
+}
 .stats__label {
   font-size:var(--t-xs); font-weight:300;
   letter-spacing:.22em; text-transform:uppercase; color:var(--dim);
@@ -692,7 +755,11 @@ button {
   display:grid; grid-template-columns:1fr 1fr;
   gap:clamp(3rem,8vw,9rem); align-items:start;
 }
-.contact__info .body-text { margin-top:1.8rem; max-width:380px; }
+/* Contact description text */
+.contact__grid .body-text {
+  margin-top:1.8rem;
+  max-width:380px;
+}
 
 .c-links { margin-top:2.5rem; display:flex; flex-direction:column; gap:1rem; }
 .c-link {
@@ -742,6 +809,17 @@ textarea.form__field { resize:none; height:100px; }
   margin-top:.5rem;
 }
 .btn-submit:hover { background:var(--gold); transform:translateY(-2px); }
+
+.btn-secondary--link {
+    display: inline-block;
+    color: var(--ink);
+    border-color: var(--border);
+    padding: 1rem 3rem;
+    margin-top:.5rem;
+}
+
+.btn-secondary--link:hover { color: var(--white); transform:translateY(-2px); }
+
 
 /* ─────────────────────────────────────
    STORY PAGE — NARRATIVE
